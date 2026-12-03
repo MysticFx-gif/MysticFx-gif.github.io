@@ -1,0 +1,168 @@
+/* =========================================
+    Michael Ryan            My Portfolio
+   ========================================= */
+
+
+/* Main Page - 60% colour */
+body {
+    margin: 0;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    color: #222222;
+
+}
+
+nav {
+    background-color: #26465e;
+    height: 10px;
+   
+}
+ 
+
+/* Desktop Navigation - 30% colour */
+#desktopMenu {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* Desktop Navigation Links */
+#desktopMenu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+#mobileMenu{
+    background-color: black;
+    color:white;
+    padding: 15px
+}
+
+
+/* Keep the main content centred */
+main {
+    margin: auto
+}
+
+
+/* Keep each section inside a centred box */
+section {
+    background-color: white;
+    padding: 40px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+
+/* 10% colour - CTA */
+.cta {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    
+}
+
+.cta:hover{
+    background-color: orange;
+    color: white;
+}
+
+/* for main img */
+img {
+    max-width: 100%;
+
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/*border style*/
+th{
+    background-color:lightslategrey;
+
+}
+
+td{
+    border-radius: 10px;
+
+}
+
+/* Skills  Grid*/
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    
+   
+}
+
+/* Individual Skill Cards*/
+.skill-card {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+
+}
+
+.skill-card img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    
+}
+
+.skill-card h3{
+    color: #24445c;
+    margin: 15px 0 10px;
+    font-size: 20px;
+}
+
+
+.skill-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* Phone media query - leave blank for now */
+@media (max-width: 600px)
+{  
+    .skills-grid{
+
+    grid-template-columns: 1fr;
+    
+} 
+#desktopMenu{
+    display: grid;
+    
+}
+
+
+}
+
+/* Tablet media query - leave blank for now */
+@media (min-width: 600px) {
+.skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+    
+}
