@@ -17,6 +17,7 @@
         min-height: 75vh;
         color: white;
         align-items: center;
+        justify-content: center;
 }
 
 .cta {
@@ -44,10 +45,17 @@ body {
     background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
         url("../images/EPSunset.png");
     background-size: cover;
+    background-attachment: fixed;
     background-repeat: no-repeat;
     min-height: 100px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-weight: 400;
     color: white;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: 700
 }
 
 /* changes the nav bar */
@@ -64,6 +72,10 @@ nav {
     background-color: rgba(11, 17, 26, 0.94);
     padding: 15px;                      /* also adjusts the height of the top nav bar */
     text-align: center;
+
+    #mobileMenu {
+        display: none;
+    }
 }
 
 
@@ -74,9 +86,12 @@ nav {
     margin: 10px;
 }
 
+#desktopMenu a:hover {
+    color: #FF784E;
+}
+
 #mobileMenu{
     background-color: rgba(11, 17, 26, 0.94);
-    backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     color:white;
     padding: 15px 20px;
@@ -107,7 +122,7 @@ nav {
     color: white;
     text-decoration: none;
     padding: 12px 0;
-    border-top: 1px solid rgba(255, 255, 255, 0,1);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 /* open dropdown links when checkbox is checked */
@@ -117,7 +132,15 @@ nav {
 
 #about {
     padding: 50px 100px;
-    margin-top: 0;
+    max-width: 80ch; 
+    margin: 0 auto 15px;
+}
+
+#about p,
+#Mission p,
+#contact p {
+    max-width: 65ch;
+    margin: 0 auto 15px;
 }
 
 /* Keep the main content centred */
@@ -137,12 +160,17 @@ section {
     max-width: 1200px;
 }
 
+section h2 {
+    margin-bottom: 24px; 
+    letter-spacing: 0.5px;
+}
+
 section a{
     color: white;
 }
 
 #skills {
-    padding: 25px 100px;
+    padding: 50px 100px;
 }
 
 /* Make all cards in the same row match the tallest card's height */
@@ -181,10 +209,72 @@ section a{
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
 }
 
+/* Projects Section */
+#projects {
+    padding: 50px 100px;
+}
+
+#projects .project-card {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+#projects .project-card h3 {
+    margin: 0 0 6px;
+}
+
+#projects .project-date {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #FF784E;
+    margin-bottom: 12px;
+}
+
+#projects .project-card p {
+    max-width: 55ch;
+    margin: 0 auto 18px;
+}
+
+/* Tech Stack Tags */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.project-tags span {
+    background-color: rgba(255, 87, 34, 0.15);
+    border: 1px solid rgba(255, 120, 78, 0.4);
+    color: #FF784E;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+#projects .project-card:hover {
+    border-color: rgba(255, 120, 78, 0.5);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
 
 #education .education-grid {
     grid-template-columns: repeat(2, 1fr);
     display: grid;
+    gap: 16px;
+}
+
+#education .education-card {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 20px;
 }
 
 /* Island View img */
@@ -211,6 +301,13 @@ section a{
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
 }
 
+#experience .experience-card{
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 20px;
+}
+
 /* The Keg img */
 #experience .experience-card img {
     width: auto;
@@ -234,14 +331,46 @@ section a{
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
 }
 
+#Mission {
+    padding: 50px 100px;
+}
+
+#contact {
+    padding: 50px 100px;
+}
+
+#contact a{
+    color: #FF784E;
+}
+
+#resume {
+    padding: 50px 100px;
+}
+
+/* Download Button for Resume */
+.download-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #FF5722;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.download-btn:hover {
+  background-color: #FF784E;
+}
+
 /* button that brings user to top of page */
 .TopButton {
     display: inline-block;
     background-color: #FF5722;
     color: white;
     padding: 8px 10px;                  /* adjusts the border of the button height and width */
-    border-radius: 10px;
-    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 5px;
     text-decoration: none;              /* removes the underline from button text */
 }
 
@@ -257,24 +386,6 @@ section a{
     margin: 30px auto;
 }
 
-/* Download Button for Resume */
-.download-btn {
-  display: inline-block;
-  padding: 12px 24px;
-  background-color: #FF5722;
-  color: #ffffff;
-  text-decoration: none;
-  font-family: sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  border-radius: 6px;
-  transition: background-color 0.2s ease;
-}
-
-.download-btn:hover {
-  background-color: #FF784E;
-}
-
 /* Footer */
 footer {
     background-color: rgba(11, 17, 26, 0.94);
@@ -282,6 +393,14 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 40px;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 16px;
+    max-width: 600px;
+    margin: 15px auto 0;
 }
 
 /* Individual Social Media Card */
@@ -324,8 +443,12 @@ footer {
 
     #about,
     #skills,
+    #projects,
     #education,
     #experience,
+    #Mission,
+    #contact,
+    #resume,
     section {
         padding: 30px 20px;
     }
@@ -342,6 +465,10 @@ footer {
     }
 
     #education .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .media-grid { 
         grid-template-columns: 1fr;
     }
 }
