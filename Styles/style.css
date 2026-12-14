@@ -25,7 +25,7 @@
     background-color: #FF5722;
     color: white;
     padding: 12px 32px;
-    margin-top: 15px;
+    margin-top: 200px;
     text-decoration: none; 
     border-radius: 5px;
     font-weight: bold;    
@@ -36,7 +36,6 @@
 /* makes it so that when I hover the contact me button, it turns orange and the text is white */ 
 .cta:hover {
     background-color: #FF784E;
-    color: white;
 }
 
 /* Main Page - 60% colour */
@@ -47,7 +46,6 @@ body {
     background-size: cover;
     background-attachment: fixed;
     background-repeat: no-repeat;
-    min-height: 100px;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     font-weight: 400;
     color: white;
@@ -72,10 +70,6 @@ nav {
     background-color: rgba(11, 17, 26, 0.94);
     padding: 15px;                      /* also adjusts the height of the top nav bar */
     text-align: center;
-
-    #mobileMenu {
-        display: none;
-    }
 }
 
 
@@ -133,7 +127,6 @@ nav {
 #about {
     padding: 50px 100px;
     max-width: 80ch; 
-    margin: 0 auto 15px;
 }
 
 #about p,
@@ -143,17 +136,11 @@ nav {
     margin: 0 auto 15px;
 }
 
-/* Keep the main content centred */
-main {
-    margin: auto
-}
-
 /* Keep each section inside a centred box */
 section {
     background-color: rgba(15, 23, 35, 0.82);
     padding: 40px;
     margin: 25px auto;
-    margin-bottom: 10px;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     text-align: center;
@@ -169,10 +156,6 @@ section a{
     color: white;
 }
 
-#skills {
-    padding: 50px 100px;
-}
-
 /* Make all cards in the same row match the tallest card's height */
 #skills .skills-grid {
     display: grid;
@@ -181,8 +164,10 @@ section a{
     gap: 16px;
 }
 
-/* Lock the image and h3 at the top and let the p row absorb extra space */
-#skills .skill-card{
+/* all cards */
+#skills .skill-card,
+#education-card,
+#experience-card {
     background-color: rgba(255, 255, 255, 0.04);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 20px;
@@ -190,7 +175,6 @@ section a{
     display: grid;
     grid-template-rows: 100px auto 1fr;
     justify-items: center;
-    min-height: 50px;
 }
 
 #skills .skill-card img{
@@ -207,11 +191,6 @@ section a{
 
 .skill-card:hover {
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
-}
-
-/* Projects Section */
-#projects {
-    padding: 50px 100px;
 }
 
 #projects .project-card {
@@ -270,13 +249,6 @@ section a{
     gap: 16px;
 }
 
-#education .education-card {
-    background-color: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 20px;
-    padding: 20px;
-}
-
 /* Island View img */
 #education .education-card img {
     width: auto;
@@ -299,13 +271,6 @@ section a{
 /* Hover Effect */
 #education .education-card:hover {
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
-}
-
-#experience .experience-card{
-    background-color: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 20px;
-    padding: 20px;
 }
 
 /* The Keg img */
@@ -331,20 +296,17 @@ section a{
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
 }
 
-#Mission {
-    padding: 50px 100px;
-}
-
-#contact {
+/* section padding */
+#skills,
+#projects,
+#Mission,
+#contact,
+#resume {
     padding: 50px 100px;
 }
 
 #contact a{
     color: #FF784E;
-}
-
-#resume {
-    padding: 50px 100px;
 }
 
 /* Download Button for Resume */
@@ -377,11 +339,9 @@ section a{
 /* button hover */
 .TopButton:hover {
     background-color: #FF784E;
-    color: white;
 }
 
 .top-button-container {
-    width: 100%;
     text-align: center;
     margin: 30px auto;
 }
@@ -437,9 +397,6 @@ footer {
     #desktopMenu{
     display: none;
 }
-    #desktopmenu a {
-        display: none;
-    }
 
     #about,
     #skills,
@@ -454,14 +411,6 @@ footer {
     }
     #mobileMenu {
         display: block;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        height: auto;
-    }
-
-    #education {
-        padding: 30px 20px;
     }
 
     #education .education-grid {
