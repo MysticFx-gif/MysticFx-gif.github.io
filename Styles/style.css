@@ -2,7 +2,6 @@
     Michael Ryan            My Portfolio
    ========================================= */
 
-
 #home{
      background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
         url("../images/EasternPassageHero.png");
@@ -172,6 +171,8 @@ section a{
 
 #skills .skill-card img{
     border-radius: 15px;
+    width: 80px;
+    height: 80px;
 }
 
 #skills .skill-card h3 {
@@ -184,41 +185,6 @@ section a{
     box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
 }
 
-/* target html img*/
-#skills .skill-card:nth-child(1) img{
-    width: 80px;
-    height: 80px;
-}
-
-/* target css img*/
-#skills .skill-card:nth-child(2) img{
-   width: 80px;
-    height: 80px;
-}
-
-/* target python img*/
-#skills .skill-card:nth-child(3) img{
-   width: 80px;
-    height: 80px;
-}
-
-/* targets javascript img*/
-#skills .skill-card:nth-child(4) img{
-    width: 80px;
-    height: 80px;
-}
-
-/* targets linux img*/
-#skills .skill-card:nth-child(5) img{
-    width: 80px;
-    height: 80px;
-}
-
-/* target sql img*/
-#skills .skill-card:nth-child(6) img{
-    width: 80px;
-    height: 80px;
-}
 
 #education .education-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -295,15 +261,6 @@ section a{
     margin: 30px auto;
 }
 
-/* Footer */
-footer {
-    background-color: rgba(11, 17, 26, 0.94);
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-}
-
 /* Download Button for Resume */
 .download-btn {
   display: inline-block;
@@ -320,6 +277,15 @@ footer {
 
 .download-btn:hover {
   background-color: #FF784E;
+}
+
+/* Footer */
+footer {
+    background-color: rgba(11, 17, 26, 0.94);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }
 
 /* Individual Social Media Card */
@@ -341,9 +307,15 @@ footer {
 
 /* Phone media query */
 @media (max-width: 600px) {  
-
     
-#skills .skills-grid{
+#home {
+    min-height: auto;
+}
+    nav {
+    height: auto;
+    }
+
+    #skills .skills-grid{
     grid-template-columns: 1fr;
 } 
 
