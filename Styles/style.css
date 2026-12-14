@@ -64,10 +64,6 @@ nav {
     background-color: rgba(11, 17, 26, 0.94);
     padding: 15px;                      /* also adjusts the height of the top nav bar */
     text-align: center;
-
-    #mobileMenu {
-        display: none;
-    }
 }
 
 
@@ -80,7 +76,7 @@ nav {
 
 #mobileMenu{
     background-color: rgba(11, 17, 26, 0.94);
-    backdrop-filter: blue(10px);
+    backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     color:white;
     padding: 15px 20px;
@@ -132,7 +128,6 @@ main {
 /* Keep each section inside a centred box */
 section {
     background-color: rgba(15, 23, 35, 0.82);
-    border: 1px solid rgba(255,255,255,0,15);
     padding: 40px;
     margin: 25px auto;
     margin-bottom: 10px;
@@ -162,6 +157,7 @@ section a{
 #skills .skill-card{
     background-color: rgba(255, 255, 255, 0.04);
     border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
     padding: 20px;
     display: grid;
     grid-template-rows: 100px auto 1fr;
