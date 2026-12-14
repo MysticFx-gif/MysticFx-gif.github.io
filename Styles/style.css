@@ -3,6 +3,42 @@
    ========================================= */
 
 
+#home{
+     background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
+        url("../images/EasternPassageHero.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        text-shadow: 0.2px 0.2px 5px black;
+        background-position: center;  
+        padding: 80px 15%;
+        margin: 0;
+        max-width: 100%;
+        min-height: 75vh;
+        color: white;
+        align-items: center;
+}
+
+.cta {
+    display: inline-block;
+    background-color: #FF5722;
+    color: white;
+    padding: 12px 32px;
+    margin-top: 15px;
+    text-decoration: none; 
+    border-radius: 5px;
+    font-weight: bold;    
+    width: fit-content;
+    
+}
+    
+/* makes it so that when I hover the contact me button, it turns orange and the text is white */ 
+.cta:hover {
+    background-color: #FF784E;
+    color: white;
+}
+
 /* Main Page - 60% colour */
 body {
     margin: 0;
@@ -82,43 +118,6 @@ nav {
 /* open dropdown links when checkbox is checked */
 #menuToggle:checked ~ .mobile-links {
     display: flex;
-}
-
-#home{
-     background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
-        url("../images/EasternPassageAbove.png");
-        background-size: cover;
-        background-repeat: no-repeat;
-        display: flex;
-        flex-direction: column;
-        text-shadow: 0.2px 0.2px 1px black;
-        background-position: center;  
-        padding: 80px 15%;
-        margin: 0;
-        max-width: 100%;
-        min-height: 75vh;
-        color: white;
-        align-items: center;
-}
-
-/* 10% colour - CTA */
-.cta {
-    display: inline-block;
-    background-color: rgba(11, 17, 26, 0.94);
-    color: white;
-    padding: 12px 32px;
-    margin-top: 15px;
-    text-decoration: none; 
-    border-radius: 5px;
-    font-weight: bold;    
-    width: fit-content;
-    
-}
-
-/* makes it so that when I hover the contact me button, it turns orange and the text is white */ 
-.cta:hover {
-    background-color: orangered;
-    color: white;
 }
 
 #about {
@@ -276,7 +275,7 @@ section a{
 /* button that brings user to top of page */
 .TopButton {
     display: inline-block;
-    background-color: rgba(11, 17, 26, 0.94);
+    background-color: #FF5722;
     color: white;
     padding: 8px 10px;                  /* adjusts the border of the button height and width */
     border-radius: 10px;
@@ -286,7 +285,7 @@ section a{
 
 /* button hover */
 .TopButton:hover {
-    background-color: orangered;
+    background-color: #FF784E;
     color: white;
 }
 
@@ -309,7 +308,7 @@ footer {
 .download-btn {
   display: inline-block;
   padding: 12px 24px;
-  background-color: black;
+  background-color: #FF5722;
   color: #ffffff;
   text-decoration: none;
   font-family: sans-serif;
@@ -320,7 +319,7 @@ footer {
 }
 
 .download-btn:hover {
-  background-color: orangered;
+  background-color: #FF784E;
 }
 
 /* Individual Social Media Card */
