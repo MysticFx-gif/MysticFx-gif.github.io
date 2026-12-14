@@ -7,8 +7,7 @@
 body {
     margin: 0;
     background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
-        url("../images/EasternPassageAbove.png");
-    background-position: bottom;
+        url("../images/EPSunset.png");
     background-size: cover;
     background-repeat: no-repeat;
     min-height: 100px;
@@ -87,7 +86,7 @@ nav {
 
 #home{
      background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
-        url("https://s.realtyninja.com/static/media/med/11189_18b10122_eastern_passage.jpg?width=943&dpr=2");
+        url("../images/EasternPassageAbove.png");
         background-size: cover;
         background-repeat: no-repeat;
         display: flex;
