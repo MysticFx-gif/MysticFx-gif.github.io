@@ -1,0 +1,389 @@
+/* =========================================
+    Michael Ryan            My Portfolio
+   ========================================= */
+
+
+/* Main Page - 60% colour */
+body {
+    margin: 0;
+    background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
+        url("../images/EasternPassageAbove.png");
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* changes the nav bar */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;         /* keeps the navbar layered above page content */
+    height: 25px;         /* changes the nav height */
+}
+ 
+
+/* Desktop Navigation - 30% colour */
+#desktopMenu {
+    background-color: rgba(11, 17, 26, 0.94);
+    padding: 15px;                      /* also adjusts the height of the top nav bar */
+    text-align: center;
+
+    #mobileMenu {
+        display: none;
+    }
+}
+
+
+/* Desktop Navigation Links */
+#desktopMenu a {
+    color: white;                   /* changes nav bar text color */
+    text-decoration: none;
+    margin: 10px;
+}
+
+#mobileMenu{
+    background-color: rgba(11, 17, 26, 0.94);
+    backdrop-filter: blue(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    color:white;
+    padding: 15px 20px;
+    display: none;
+}
+
+/* hide checkbox input */
+#menuToggle {
+    display: none;
+}
+
+#menu-btn {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+}
+
+.mobile-links{
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.mobile-links a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0,1);
+}
+
+/* open dropdown links when checkbox is checked */
+#menuToggle:checked ~ .mobile-links {
+    display: flex;
+}
+
+#home{
+     background-image: linear-gradient(rgba(11, 17, 26, 0.55), rgba(11, 17, 26, 0.7)),
+        url("https://s.realtyninja.com/static/media/med/11189_18b10122_eastern_passage.jpg?width=943&dpr=2");
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        text-shadow: 0.2px 0.2px 1px black;
+        background-position: center;  
+        padding: 80px 15%;
+        margin: 0;
+        max-width: 100%;
+        min-height: 75vh;
+        color: white;
+        align-items: center;
+}
+
+/* 10% colour - CTA */
+.cta {
+    display: inline-block;
+    background-color: rgba(11, 17, 26, 0.94);
+    color: white;
+    padding: 12px 32px;
+    margin-top: 15px;
+    text-decoration: none; 
+    border-radius: 5px;
+    font-weight: bold;    
+    width: fit-content;
+    
+}
+
+/* makes it so that when I hover the contact me button, it turns orange and the text is white */ 
+.cta:hover {
+    background-color: orangered;
+    color: white;
+}
+
+#about {
+    padding: 50px 100px;
+    margin-top: 0;
+}
+
+/* Keep the main content centred */
+main {
+    margin: auto
+}
+
+/* Keep each section inside a centred box */
+section {
+    background-color: rgba(15, 23, 35, 0.82);
+    border: 1px solid rgba(255,255,255,0,15);
+    padding: 40px;
+    margin: 25px auto;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    max-width: 1200px;
+}
+
+section a{
+    color: white;
+}
+
+#skills {
+    padding: 25px 100px;
+}
+
+/* Make all cards in the same row match the tallest card's height */
+#skills .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+    gap: 16px;
+}
+
+/* Lock the image and h3 at the top and let the p row absorb extra space */
+#skills .skill-card{
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    display: grid;
+    grid-template-rows: 100px auto 1fr;
+    justify-items: center;
+    min-height: 50px;
+}
+
+#skills .skill-card img{
+    border-radius: 15px;
+}
+
+#skills .skill-card h3 {
+    margin: 0;
+    align-self: start;
+    text-align: center;
+}
+
+.skill-card:hover {
+    box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* target html img*/
+#skills .skill-card:nth-child(1) img{
+    width: 80px;
+    height: 80px;
+}
+
+/* target css img*/
+#skills .skill-card:nth-child(2) img{
+   width: 80px;
+    height: 80px;
+}
+
+/* target python img*/
+#skills .skill-card:nth-child(3) img{
+   width: 80px;
+    height: 80px;
+}
+
+/* targets javascript img*/
+#skills .skill-card:nth-child(4) img{
+    width: 80px;
+    height: 80px;
+}
+
+/* targets linux img*/
+#skills .skill-card:nth-child(5) img{
+    width: 80px;
+    height: 80px;
+}
+
+/* target sql img*/
+#skills .skill-card:nth-child(6) img{
+    width: 80px;
+    height: 80px;
+}
+
+#education .education-grid {
+    grid-template-columns: repeat(2, 1fr);
+    display: grid;
+}
+
+/* Island View img */
+#education .education-card img {
+    width: auto;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/*Education Headings */
+#education .education-card h3 {
+    margin: 5px 0;
+}
+
+/* Education Paragraphs */
+#education .education-card p {
+    margin: 0;
+}
+
+/* Hover Effect */
+#education .education-card:hover {
+    box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* The Keg img */
+#experience .experience-card img {
+    width: auto;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/*Experience Headings */
+#experience .experience-card h3 {
+    margin: 5px 0;
+}
+
+/* Experience Paragraphs */
+#experience .experience-card p {
+    margin: 0;
+}
+
+/* Hover Effect */
+#experience .experience-card:hover {
+    box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* button that brings user to top of page */
+.TopButton {
+    display: inline-block;
+    background-color: rgba(11, 17, 26, 0.94);
+    color: white;
+    padding: 8px 10px;                  /* adjusts the border of the button height and width */
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;              /* removes the underline from button text */
+}
+
+/* button hover */
+.TopButton:hover {
+    background-color: orangered;
+    color: white;
+}
+
+.top-button-container {
+    width: 100%;
+    text-align: center;
+    margin: 30px auto;
+}
+
+/* Footer */
+footer {
+    background-color: rgba(11, 17, 26, 0.94);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Download Button for Resume */
+.download-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: black;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.download-btn:hover {
+  background-color: orangered;
+}
+
+/* Individual Social Media Card */
+.media-card {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Match Education & Skills Card Hover Effect */
+.media-card:hover {
+    box-shadow: 0px 4px 12px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Phone media query */
+@media (max-width: 600px) {  
+
+    
+#skills .skills-grid{
+    grid-template-columns: 1fr;
+} 
+
+    #desktopMenu{
+    display: none;
+}
+    #desktopmenu a {
+        display: none;
+    }
+
+    #about,
+    #skills,
+    #education,
+    #experience,
+    section {
+        padding: 30px 20px;
+    }
+    #mobileMenu {
+        display: block;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        height: auto;
+    }
+
+    #education {
+        padding: 30px 20px;
+    }
+
+    #education .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tablet media query */
+@media (min-width: 600px) {
+.skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+    
+}
